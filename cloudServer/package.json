@@ -1,0 +1,24 @@
+{
+  "name": "cloudserver",
+  "version": "1.0.0",
+  "description": "without",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/at-cs-ubbcluj-ro/individual-project-IchimVladAndrei.git#main"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/at-cs-ubbcluj-ro/individual-project-IchimVladAndrei/issues"
+  },
+  "homepage": "https://github.com/at-cs-ubbcluj-ro/individual-project-IchimVladAndrei/tree/main#readme",
+  "dependencies": {
+    "axios": "^1.8.4",
+    "fs": "^0.0.1-security",
+    "serialport": "^13.0.0"
+  }
+}
